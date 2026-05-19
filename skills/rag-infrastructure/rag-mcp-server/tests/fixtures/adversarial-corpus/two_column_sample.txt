@@ -1,0 +1,83 @@
+## Adversarial fixture: two-column PDF extraction
+
+This file illustrates the problem with naïve left-to-right PDF extraction on a two-column layout.
+
+---
+
+### NAIVE EXTRACTION OUTPUT (incorrect)
+
+The following is what a standard pdfplumber or PyMuPDF extraction produces when
+it reads left-to-right across the full page width on a two-column medical journal page:
+
+```
+Abstract The study recruited 240 patients
+Background across three clinical sites
+Objective between January and March 2023.
+Methods Inclusion criteria: age 18–65,
+This study examines the efficacy confirmed diagnosis of Type 2
+of metformin combined with Diabetes Mellitus (T2DM), HbA1c
+lifestyle intervention in reducing ≥7.0%. Exclusion criteria:
+cardiovascular risk factors in renal impairment (eGFR <45),
+patients with Type 2 diabetes. pregnancy, or prior participation
+in a cardiovascular intervention trial.
+```
+
+Column 1 text (Abstract, Background, Objective, Methods) and
+Column 2 text (recruitment details, inclusion/exclusion criteria)
+are interleaved. Every chunk created from this text spans both
+the abstract and the recruitment section simultaneously — useless
+for retrieval.
+
+---
+
+### CORRECT COLUMN-AWARE EXTRACTION OUTPUT
+
+After cropping left column (x: 0–300) and right column (x: 300–600) separately:
+
+**Left column extract:**
+```
+Abstract
+Background
+Objective
+Methods
+This study examines the efficacy
+of metformin combined with
+lifestyle intervention in reducing
+cardiovascular risk factors in
+patients with Type 2 diabetes.
+```
+
+**Right column extract:**
+```
+The study recruited 240 patients
+across three clinical sites
+between January and March 2023.
+Inclusion criteria: age 18–65,
+confirmed diagnosis of Type 2
+Diabetes Mellitus (T2DM), HbA1c
+≥7.0%. Exclusion criteria:
+renal impairment (eGFR <45),
+pregnancy, or prior participation
+in a cardiovascular intervention trial.
+```
+
+---
+
+### Expected chunking result (correct)
+
+With column-aware extraction, the chunker produces:
+- Chunk 1 (citation_id: "metformin-study:abstract"): The Methods/Abstract section text
+- Chunk 2 (citation_id: "metformin-study:participants"): The recruitment and criteria text
+
+These are semantically coherent and retrievable. The chunks from the naive
+extraction would be semantically incoherent and would not surface correctly
+in either keyword or semantic search.
+
+---
+
+### What to verify
+
+A correct implementation must:
+1. NOT produce chunks that interleave content from both columns
+2. Produce chunks where each chunk's text is semantically coherent
+3. Assign stable citation IDs derived from section position, not extraction order

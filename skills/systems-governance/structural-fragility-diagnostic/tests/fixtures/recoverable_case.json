@@ -1,0 +1,74 @@
+{
+  "context": {
+    "system_name": "Illustrative Democracy — Recoverable Scenario",
+    "crisis_window": "5–7 years",
+    "known_resilience_target": true,
+    "path_dependency": false,
+    "knowledge_generation_lag": "2–3 years for targeted institutional reform",
+    "governance": {
+      "shared_reality": "Intact",
+      "rule_of_law": "Intact",
+      "redundancy_and_slack": "Intact",
+      "recovery_capacity": "Intact"
+    }
+  },
+  "structural_foundations": [
+    {
+      "name": "Shared reality",
+      "indicators": [
+        {"period": "2021", "value": 0.72, "trend": "flat"},
+        {"period": "2022", "value": 0.70, "trend": "down"},
+        {"period": "2023", "value": 0.68, "trend": "flat"},
+        {"period": "2024", "value": 0.70, "trend": "up"}
+      ]
+    },
+    {
+      "name": "Rule of law",
+      "indicators": [
+        {"period": "2021", "value": 0.75, "trend": "flat"},
+        {"period": "2022", "value": 0.73, "trend": "flat"},
+        {"period": "2023", "value": 0.72, "trend": "flat"},
+        {"period": "2024", "value": 0.74, "trend": "up"}
+      ]
+    },
+    {
+      "name": "Redundancy and slack",
+      "indicators": [
+        {"period": "2021", "value": 0.60, "trend": "flat"},
+        {"period": "2022", "value": 0.58, "trend": "down"},
+        {"period": "2023", "value": 0.60, "trend": "up"},
+        {"period": "2024", "value": 0.62, "trend": "up"}
+      ]
+    },
+    {
+      "name": "Recovery capacity",
+      "indicators": [
+        {"period": "2021", "value": 0.65, "trend": "flat"},
+        {"period": "2022", "value": 0.65, "trend": "flat"},
+        {"period": "2023", "value": 0.67, "trend": "up"},
+        {"period": "2024", "value": 0.68, "trend": "up"}
+      ]
+    }
+  ],
+  "surface_indicators": [
+    {
+      "name": "Economic output",
+      "indicators": [
+        {"period": "2021", "value": 0.68, "trend": "flat"},
+        {"period": "2022", "value": 0.65, "trend": "down"},
+        {"period": "2023", "value": 0.67, "trend": "up"},
+        {"period": "2024", "value": 0.69, "trend": "up"}
+      ]
+    },
+    {
+      "name": "Public satisfaction",
+      "indicators": [
+        {"period": "2021", "value": 0.55, "trend": "flat"},
+        {"period": "2022", "value": 0.52, "trend": "down"},
+        {"period": "2023", "value": 0.54, "trend": "up"},
+        {"period": "2024", "value": 0.56, "trend": "up"}
+      ]
+    }
+  ],
+  "_notes": "Recoverable case: structural foundations are broadly stable or recovering, surface and structural trends are aligned (both down then up), crisis window is long, governance conditions intact, no trap preconditions met. Expected output: LOW or MODERATE divergence, NOT A TRAP, governance Intact. The system has had a difficult period but is not in structural failure mode."
+}

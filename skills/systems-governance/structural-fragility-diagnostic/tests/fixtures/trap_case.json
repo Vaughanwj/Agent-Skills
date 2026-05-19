@@ -1,0 +1,74 @@
+{
+  "context": {
+    "system_name": "Illustrative Western Democracy — Trap Scenario",
+    "crisis_window": "12–18 months",
+    "known_resilience_target": false,
+    "path_dependency": true,
+    "knowledge_generation_lag": "5–10 years for institutional reform",
+    "governance": {
+      "shared_reality": "Degraded",
+      "rule_of_law": "Degraded",
+      "redundancy_and_slack": "Degraded",
+      "recovery_capacity": "Degraded"
+    }
+  },
+  "structural_foundations": [
+    {
+      "name": "Shared reality",
+      "indicators": [
+        {"period": "2021", "value": 0.55, "trend": "down"},
+        {"period": "2022", "value": 0.45, "trend": "down"},
+        {"period": "2023", "value": 0.35, "trend": "down"},
+        {"period": "2024", "value": 0.25, "trend": "down"}
+      ]
+    },
+    {
+      "name": "Rule of law",
+      "indicators": [
+        {"period": "2021", "value": 0.60, "trend": "flat"},
+        {"period": "2022", "value": 0.55, "trend": "down"},
+        {"period": "2023", "value": 0.45, "trend": "down"},
+        {"period": "2024", "value": 0.38, "trend": "down"}
+      ]
+    },
+    {
+      "name": "Redundancy and slack",
+      "indicators": [
+        {"period": "2021", "value": 0.40, "trend": "down"},
+        {"period": "2022", "value": 0.35, "trend": "down"},
+        {"period": "2023", "value": 0.30, "trend": "down"},
+        {"period": "2024", "value": 0.25, "trend": "down"}
+      ]
+    },
+    {
+      "name": "Recovery capacity",
+      "indicators": [
+        {"period": "2021", "value": 0.50, "trend": "flat"},
+        {"period": "2022", "value": 0.45, "trend": "down"},
+        {"period": "2023", "value": 0.38, "trend": "down"},
+        {"period": "2024", "value": 0.30, "trend": "down"}
+      ]
+    }
+  ],
+  "surface_indicators": [
+    {
+      "name": "Economic output",
+      "indicators": [
+        {"period": "2021", "value": 0.70, "trend": "up"},
+        {"period": "2022", "value": 0.72, "trend": "up"},
+        {"period": "2023", "value": 0.71, "trend": "flat"},
+        {"period": "2024", "value": 0.73, "trend": "up"}
+      ]
+    },
+    {
+      "name": "Public order",
+      "indicators": [
+        {"period": "2021", "value": 0.65, "trend": "flat"},
+        {"period": "2022", "value": 0.65, "trend": "flat"},
+        {"period": "2023", "value": 0.63, "trend": "flat"},
+        {"period": "2024", "value": 0.62, "trend": "flat"}
+      ]
+    }
+  ],
+  "_notes": "Trap case: all four structural foundations declining while surface indicators are stable or improving. All three trap preconditions are met. All four governance conditions are degraded. Expected output: CRITICAL or HIGH divergence, FULL TRAP, all governance conditions Degraded."
+}

@@ -1,0 +1,63 @@
+---
+name: your-skill-name
+description: >
+  One or two sentences: what this skill does AND when to use it.
+  Be specific about trigger contexts. Lean slightly "pushy" — include
+  synonyms and related contexts so the agent picks it up when needed.
+  Max ~200 chars for the description field value.
+# dependencies: package>=1.0, other-package  # optional
+---
+
+# Your Skill Name
+
+Brief orientation: what problem this skill solves and why it's worth a dedicated skill.
+
+## When to apply
+
+- Trigger context 1 (be concrete — file types, user phrases, domain keywords)
+- Trigger context 2
+- Trigger context 3
+
+## Inputs
+
+Describe what you need from the user or context to run this skill. Include:
+- Required inputs
+- Optional inputs with sensible defaults
+- File types or schemas expected
+
+## Procedure
+
+Step-by-step instructions. Use imperatives. Explain the *why* behind non-obvious steps.
+
+1. First, do X because Y.
+2. Then run `scripts/helper.py --input <file>` to Z.
+3. If you encounter [edge case], handle it by [approach] — this matters because [reason].
+
+Read [references/guide.md](references/guide.md) for detailed reference material before step 2.
+
+## Output format
+
+Describe the expected output structure. Use a fixed template when the output schema matters:
+
+```
+# Findings Report
+
+## Summary
+<one-paragraph summary>
+
+## Findings
+| Severity | Location | Rule | Remediation |
+|----------|----------|------|-------------|
+| ...      | ...      | ...  | ...         |
+```
+
+## Examples
+
+**Example 1:**
+Input: [describe the input]
+Output: [describe the expected output]
+
+## Edge cases and gotchas
+
+- [Non-obvious behaviour or constraint]
+- [Common mistake to avoid]
